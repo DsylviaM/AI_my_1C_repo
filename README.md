@@ -1,1 +1,0 @@
-# AI_my_1C_repo
